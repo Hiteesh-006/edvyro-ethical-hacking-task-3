@@ -1,0 +1,9 @@
+﻿Isolation check, 2026-12-27T10:35:55.246Z
+Ports: 4871
+This computer's network addresses: [REDACTED-LOCAL-IP], [REDACTED-LOCAL-IP]
+
+FAIL  127.0.0.1:4871 refused: start the lab first, then run this again
+PASS  [REDACTED-LOCAL-IP]:4871 no answer on "Ethernet 3"
+PASS  [REDACTED-LOCAL-IP]:4871 no answer on "Wi-Fi"
+
+1 check(s) failed: fix them before you test.
